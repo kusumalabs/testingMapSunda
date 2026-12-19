@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas>=2.0
+pydeck>=0.9
+requests>=2.31
+beautifulsoup4>=4.12
